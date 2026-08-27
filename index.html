@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f7f2" />
+  <title>Atlas Research | Autonomous research workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+   <link rel="stylesheet" href="auth.css" />
+  <link rel="stylesheet" href="evidence-polish.css" />
+</head>
+<body>
+   <section class="auth-screen" id="authScreen" aria-labelledby="authTitle">
+     <div class="auth-grid-art" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+     <div class="auth-brand"><span class="brand-mark">✳</span><span>atlas</span><span class="brand-dot">/</span></div>
+     <div class="auth-layout">
+       <div class="auth-intro"><span class="auth-overline">Northstar Lab · private workspace</span><h1>Research,<br><i>with receipts.</i></h1><p>An autonomous research agent for teams who need sharper answers and a clear trail back to the evidence.</p><div class="auth-proof"><span class="proof-icon">⌁</span><span><b>Evidence stays attached.</b><small>Every claim is linked to its source.</small></span></div></div>
+       <form class="auth-card" id="loginForm"><div class="auth-card-top"><span class="panel-kicker">Workspace access</span><span class="secure-label">◉ Encrypted</span></div><h2 id="authTitle">Welcome back</h2><p>Sign in to continue to your research workspace.</p><label for="emailInput">Work email</label><input id="emailInput" type="email" value="researcher@northstar.lab" autocomplete="email" required /><label for="passwordInput">Password</label><div class="password-wrap"><input id="passwordInput" type="password" value="atlas-demo" autocomplete="current-password" required /><button type="button" class="password-toggle" id="passwordToggle" aria-label="Show password">◉</button></div><button class="auth-submit" type="submit">Enter workspace <span>→</span></button><div class="auth-divider"><span>or</span></div><button class="invite-button" type="button" id="inviteBtn"><span>↗</span> Use an invite link</button><small class="auth-note">Demo access is local to this browser.</small></form>
+       </div>
+       <div class="auth-footer"><span>Atlas Research OS</span><span>Built for careful thinking</span><span>2026</span></div>
+     </section>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">✳</span><span>atlas</span><span class="brand-dot">/</span></div>
+      <div class="workspace-switcher"><span class="workspace-avatar">N</span><span><b>Northstar Lab</b><small>Personal workspace</small></span><span class="chevron">⌄</span></div>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="nav-item active" href="#research"><span>◉</span> Research <kbd>⌘ 1</kbd></a>
+        <a class="nav-item" href="#sources"><span>▣</span> Source library <em>24</em></a>
+        <a class="nav-item" href="#briefs"><span>▤</span> Saved briefs</a>
+      </nav>
+      <div class="nav-label">Recent threads</div>
+      <div class="thread-list">
+        <button class="thread active-thread"><span class="thread-pulse"></span><span>Grid-scale energy storage</span><small>Just now</small></button>
+        <button class="thread"><span class="thread-icon">↗</span><span>Open source AI models</span><small>Yesterday</small></button>
+        <button class="thread"><span class="thread-icon">↗</span><span>Carbon removal landscape</span><small>Aug 21</small></button>
+      </div>
+      <div class="sidebar-footer"><button class="icon-button" aria-label="Settings">⚙</button><span>Agent status</span><span class="status-dot"></span><b>Ready</b><button class="signout-button" id="signoutBtn">Sign out</button></div>
+    </aside>
+
+    <main class="main-content" id="research">
+      <header class="topbar"><div class="breadcrumbs"><span>Research</span><span>/</span><b>New investigation</b></div><div class="top-actions"><button class="quiet-button" id="shareBtn">↗ <span>Share workspace</span></button><button class="quiet-button">⌘ K <span>Command menu</span></button><button class="profile">N</button></div></header>
+      <section class="research-canvas">
+        <div class="eyebrow"><span class="live-dot"></span> Autonomous research agent <span class="slash">/</span> <span>Deep research mode</span></div>
+        <div class="title-row"><div><h1>What are the next<br><i>breakthroughs</i> in energy storage?</h1><p class="subhead">A grounded synthesis across your private sources and the open web.</p></div><button class="export-button" id="exportBtn">↗ <span>Export brief</span></button></div>
+        <div class="query-box"><div class="query-icon">⌕</div><input id="queryInput" value="What are the next breakthroughs in energy storage?" aria-label="Research question" /><button class="run-button" id="runBtn"><span>Run research</span><span class="run-arrow">→</span></button></div>
+        <div class="suggestions"><span>Try a direction</span><button data-query="Compare sodium-ion and solid-state batteries">Sodium-ion vs. solid-state <span>↗</span></button><button data-query="Which energy storage markets are growing fastest?">Fastest-growing markets <span>↗</span></button><button data-query="Map the key players in long-duration storage">Map key players <span>↗</span></button></div>
+
+        <div class="workspace-grid">
+          <section class="answer-panel panel"><div class="panel-header"><div><span class="panel-kicker">Synthesis</span><h2 id="answerTitle">The storage stack is becoming more modular.</h2></div><div class="confidence"><span class="confidence-ring">92</span><span>Confidence<br><b>High</b></span></div></div><div class="answer-copy" id="answerCopy"><p>The next wave of energy storage will not be won by a single chemistry. It will be defined by <strong>fit-for-purpose systems</strong> that trade energy density, duration, and cost across very different grids.</p><p>Three signals stand out: sodium-ion is moving into cost-sensitive mobility and stationary storage; iron-air and other aqueous systems are making multi-day duration more practical; and software is becoming the connective tissue that lets mixed assets behave like one reliable resource.</p></div><div class="citation-row"><button class="citation" data-source="Nature Energy · 2024"><span>[1]</span> Nature Energy · 2024</button><button class="citation" data-source="IEA · Batteries and Secure Energy Transitions"><span>[2]</span> IEA · Batteries and Secure Energy Transitions</button><button class="citation" data-source="Form Energy · Technical brief"><span>[3]</span> Form Energy · Technical brief</button></div><div class="answer-footer"><span>Generated 8 seconds ago</span><span class="footer-divider"></span><button id="copyBtn">Copy answer <span>⌘ C</span></button><button>Helpful? <span>↑</span> <span>↓</span></button></div></section>
+          <aside class="trace-panel panel"><div class="panel-header compact"><div><span class="panel-kicker">Agent trace</span><h2>Research path</h2></div><span class="trace-time">00:08.4</span></div><div class="trace-list"><div class="trace-step done"><span class="step-mark">✓</span><div><b>Scoped the question</b><small>Defined 4 research angles</small></div><time>1.2s</time></div><div class="trace-step done"><span class="step-mark">✓</span><div><b>Retrieved sources</b><small>24 sources · 8.3k passages</small></div><time>3.8s</time></div><div class="trace-step done"><span class="step-mark">✓</span><div><b>Cross-checked claims</b><small>12 claims verified</small></div><time>2.1s</time></div><div class="trace-step active-step"><span class="step-mark">✦</span><div><b>Wrote synthesis</b><small>Grounded in 3 primary sources</small></div><span class="typing-dots">•••</span></div></div><div class="trace-bottom"><span class="mini-orbit">◌</span><span>Sources stay attached to every claim.</span></div></aside>
+        </div>
+
+        <section class="evidence-section" aria-labelledby="evidence-title">
+          <div class="section-heading evidence-heading"><div><span class="panel-kicker">Evidence graph</span><h2 id="evidence-title">How the answer holds together</h2></div><div class="evidence-legend"><span><i class="legend-dot claim-dot"></i>Claim</span><span><i class="legend-dot source-dot"></i>Source</span><span class="graph-health">● No unresolved conflicts</span></div></div>
+          <div class="evidence-graph">
+            <div class="graph-column claims-column"><span class="column-label">Claims</span><button class="graph-node claim-node claim-one" data-node="Fit-for-purpose systems">Fit-for-purpose systems <b>92%</b></button><button class="graph-node claim-node claim-two" data-node="Multi-day duration">Multi-day duration <b>87%</b></button><button class="graph-node claim-node claim-three" data-node="Software orchestration">Software orchestration <b>81%</b></button></div>
+            <div class="graph-lines" aria-hidden="true"><span class="line line-a"></span><span class="line line-b"></span><span class="line line-c"></span><span class="line line-d"></span><span class="line line-e"></span></div>
+            <div class="graph-column sources-column"><span class="column-label">Retrieved sources</span><button class="graph-node source-node source-one" data-node="Nature Energy 2024"><small>JOURNAL</small>Nature Energy 2024</button><button class="graph-node source-node source-two" data-node="IEA transition report"><small>REPORT</small>IEA transition report</button><button class="graph-node source-node source-three" data-node="Form Energy brief"><small>BRIEF</small>Form Energy brief</button></div>
+            <div class="graph-metric"><span class="metric-value">12</span><span>claims<br>verified</span><span class="metric-divider"></span><span class="metric-value">3</span><span>primary<br>sources</span></div>
+          </div>
+        </section>
+
+        <section class="sources-section" id="sources"><div class="section-heading"><div><span class="panel-kicker">Retrieved context</span><h2>Sources that shaped this answer</h2></div><button class="text-button">View all 24 sources <span>→</span></button></div><div class="source-grid"><article class="source-card"><div class="source-top"><span class="source-type journal">Journal</span><span>↗</span></div><h3>High energy density solid-state batteries</h3><p>Nature Energy <span>·</span> Jun 2024</p><div class="source-match"><span style="width:94%"></span></div><small>94% semantic match</small></article><article class="source-card"><div class="source-top"><span class="source-type report">Report</span><span>↗</span></div><h3>Batteries and Secure Energy Transitions</h3><p>International Energy Agency <span>·</span> 2024</p><div class="source-match"><span style="width:89%"></span></div><small>89% semantic match</small></article><article class="source-card"><div class="source-top"><span class="source-type brief">Brief</span><span>↗</span></div><h3>Multi-day energy storage: the missing link</h3><p>Form Energy <span>·</span> Feb 2024</p><div class="source-match"><span style="width:84%"></span></div><small>84% semantic match</small></article></div></section>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status">Copied to clipboard</div>
+  <script src="app.js"></script>
+</body>
+</html>
